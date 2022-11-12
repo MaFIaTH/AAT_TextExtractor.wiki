@@ -1,4 +1,5 @@
 # **Welcome to the AAT_TextExtractor wiki!**
+This Wiki will update continual information on this project such as SpeakerIDs and Names, check back often.
 
 ## SpeakerIDs and Names
 * 0 = Clear Speaker
